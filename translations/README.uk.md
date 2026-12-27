@@ -8,15 +8,21 @@
 
 **[Переглянути застосунок](https://telegramscraper.shop/telegram-scraper-app)** · **[Ціни](https://telegramscraper.shop/pricing)** · **[Написати нам у Telegram: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![Список учасників групи Telegram з іменами та username](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*Усі люди на зображеннях вигадані.*
+[Увесь застосунок за 71 секунду](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*Усі люди у відео вигадані. Відео англійською; звук вмикається у плеєрі.*
 
 ## Що вміє програма
 
 ### Парсер учасників груп Telegram
 
 Вставте посилання на групу й отримайте її учасників: ім'я, @username та ID, у файлі CSV, TXT або JSON, а в застосунку ще й в Excel. З відкритого списку в наших тестах виходило близько 98% учасників, але не більше 10 000 на групу: далі Telegram список не показує. Якщо список прихований, ви отримуєте тих, хто писав, кого згадували або хто приєднався.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[Як зібрати учасників групи](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### Парсер каналів: ті, хто коментує
 
@@ -26,19 +32,25 @@
 
 Програма додає людей по одному, з паузою між ними, і показує результат для кожного: додано, не дозволяють його налаштування або вже в групі.
 
-[![Інвайтер: додавання учасників до вашої групи](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[Як додати їх до своєї групи](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### Розсилка повідомлень у Telegram за списком
 
 Напишіть повідомлення один раз. Воно надходить людям по черзі, ніхто не отримує його двічі, а після зупинки розсилка продовжується з того самого місця.
 
-[![Розсилка повідомлень у Telegram за списком](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[Як зробити розсилку](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### Пошук груп Telegram за темою
 
 Введіть тему. Програма шукає в Telegram і за іншими варіантами написання та показує, скільки людей у кожній групі.
 
-[![Пошук груп Telegram за темою](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[Як знайти групи за темою](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### Сповіщення за ключовими словами
 
@@ -102,13 +114,6 @@
 
 Це залежить від вашої країни та від того, що ви робите зі списком. У багатьох країнах імена та username вважаються персональними даними.
 
-## Відео та порівняння (англійською)
-
-- [Увесь застосунок за 71 секунду](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [Як зібрати учасників групи](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [Як додати їх до своєї групи](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [Як зробити розсилку](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [Як знайти групи за темою](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [Порівняння восьми парсерів Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[Порівняння восьми парсерів Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 Програма не створена Telegram. За те, як ви її використовуєте, відповідаєте ви: дотримуйтеся правил Telegram і законів своєї країни.

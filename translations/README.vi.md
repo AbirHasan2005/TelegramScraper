@@ -8,15 +8,21 @@
 
 **[Xem ứng dụng](https://telegramscraper.shop/telegram-scraper-app)** · **[Giá](https://telegramscraper.shop/pricing)** · **[Nhắn cho chúng tôi trên Telegram: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![Danh sách thành viên nhóm Telegram với tên và username](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*Mọi người trong hình đều là nhân vật hư cấu.*
+[Toàn bộ ứng dụng trong 71 giây](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*Mọi người trong video đều là nhân vật hư cấu. Video bằng tiếng Anh; hãy bật âm thanh trong trình phát.*
 
 ## Chương trình làm được gì
 
 ### Quét thành viên nhóm Telegram
 
 Dán liên kết của nhóm và nhận danh sách thành viên: tên, @username và ID, ở dạng CSV, TXT hoặc JSON, trong ứng dụng còn có Excel. Trong các lần thử của chúng tôi, danh sách mở cho khoảng 98% thành viên, tối đa 10.000 người mỗi nhóm, vì Telegram dừng ở đó. Nếu danh sách bị ẩn, bạn nhận được những người đã viết, được nhắc đến hoặc đã tham gia.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[Cách quét thành viên của một nhóm](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### Quét kênh: những người bình luận
 
@@ -26,19 +32,25 @@ Telegram chỉ hiển thị người đăng ký kênh cho quản trị viên c�
 
 Chương trình thêm từng người một, có khoảng nghỉ ở giữa, và hiện kết quả cho mỗi người: đã thêm, cài đặt của họ không cho phép, hoặc đã có trong nhóm.
 
-[![Thêm thành viên vào nhóm Telegram của bạn](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[Cách thêm họ vào nhóm của bạn](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### Gửi tin nhắn hàng loạt trên Telegram
 
 Viết tin nhắn một lần. Tin được gửi lần lượt cho từng người, không ai nhận hai lần, và nếu bạn dừng lại thì sau đó sẽ tiếp tục từ chỗ đã dừng.
 
-[![Gửi tin nhắn hàng loạt trên Telegram](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[Cách gửi tin nhắn hàng loạt](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### Tìm nhóm Telegram theo chủ đề
 
 Nhập một chủ đề. Chương trình tìm trên Telegram bằng cả những cách viết khác và cho biết mỗi nhóm có bao nhiêu người.
 
-[![Tìm nhóm Telegram theo chủ đề](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[Cách tìm nhóm theo chủ đề](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### Thông báo theo từ khóa
 
@@ -102,13 +114,6 @@ Một tài khoản Telegram và một khóa API miễn phí từ my.telegram.org
 
 Điều đó tùy vào quốc gia của bạn và việc bạn làm với danh sách. Ở nhiều nơi, tên và username là dữ liệu cá nhân.
 
-## Video và so sánh (tiếng Anh)
-
-- [Toàn bộ ứng dụng trong 71 giây](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [Cách quét thành viên của một nhóm](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [Cách thêm họ vào nhóm của bạn](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [Cách gửi tin nhắn hàng loạt](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [Cách tìm nhóm theo chủ đề](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [So sánh tám công cụ quét Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[So sánh tám công cụ quét Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 Chương trình này không do Telegram làm ra. Bạn chịu trách nhiệm về cách sử dụng: hãy tuân thủ quy định của Telegram và luật pháp nước bạn.

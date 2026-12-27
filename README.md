@@ -10,9 +10,11 @@ It comes in two versions: **an app with buttons** for Windows, Mac, Linux and An
 
 **[See the app](https://telegramscraper.shop/telegram-scraper-app)** · **[Prices](https://telegramscraper.shop/pricing)** · **[Write to us on Telegram: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![A list of people scraped from a Telegram group, with names and usernames, ready to save as a file](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*Everybody in the pictures is invented.*
+[The whole app in 71 seconds, with the words to read](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*Everybody in the films is invented. The films start without sound: switch it on in the player.*
 
 ## What it does
 
@@ -23,7 +25,9 @@ Paste the link of a group and get its members: name, @username and ID, as CSV, t
 - **Open member list:** in our tests about 98% of the members, up to 10,000 for each group, because Telegram stops there.
 - **Hidden member list:** the people who wrote, were mentioned or joined. In small busy groups that was nearly everybody, in big ones often about 5%.
 
-[Results from 35 real groups](https://telegramscraper.shop/scraper) · [How to read a hidden list](https://telegramscraper.shop/blog/how-to-scrape-telegram-members) · [Export to CSV](https://telegramscraper.shop/export-to-csv)
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[How to scrape a Telegram group, step by step](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group) · [Results from 35 real groups](https://telegramscraper.shop/scraper) · [How to read a hidden list](https://telegramscraper.shop/blog/how-to-scrape-telegram-members) · [Export to CSV](https://telegramscraper.shop/export-to-csv)
 
 ### Telegram channel scraper: the people who comment
 
@@ -35,25 +39,25 @@ Telegram shows the subscribers of a channel only to its admins. What you can get
 
 It adds one person after the other, with a wait in between, and shows for each one what happened: added, their settings don't allow it, or already in the group. Several accounts can share one list, so nobody is asked twice.
 
-[![People from a list are added to a Telegram group one by one, with the result for each](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
 
-[How adding works](https://telegramscraper.shop/adder)
+[How to add scraped members to your group](https://telegramscraper.shop/videos/how-to-add-scraped-members) · [More about adding](https://telegramscraper.shop/adder)
 
 ### Telegram bulk message sender: one message to a whole list
 
 Write it once and see it the way they will see it. It goes to one person after the other, nobody gets it twice, and it goes on later where it stopped. The app can also send a photo, a GIF or a video, and keeps a list of people who never want to hear from you again.
 
-[![A message is written for everybody on a list, with a preview](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
 
-[How messages work](https://telegramscraper.shop/sender)
+[How to mass message on Telegram](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram) · [More about messages](https://telegramscraper.shop/sender)
 
 ### Telegram group finder: groups about your subject
 
 Type a subject. It searches Telegram with other spellings and words too, and shows how big each group is. AI can suggest more words if you want it, and everything works without it.
 
-[![Telegram groups about cycling with their size and how much is written there](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
 
-[How finding groups works](https://telegramscraper.shop/ai-telegram-scraper)
+[How to find Telegram groups by subject](https://telegramscraper.shop/videos/how-to-find-telegram-groups) · [More about finding groups](https://telegramscraper.shop/ai-telegram-scraper)
 
 ### Telegram keyword alerts: know when somebody asks
 
@@ -91,14 +95,6 @@ One key for the app works on one computer or phone, and you can move it to a new
 ## Try it on your own group first
 
 Send the link of one group to [@AkibHridoy on Telegram](https://t.me/AkibHridoy) and you get its members as a file before you decide. You can also look at [the records of earlier purchases](https://telegramscraper.shop/purchase-evidence), with private details covered, and at the [refund policy](https://telegramscraper.shop/refund-policy).
-
-## Watch it work
-
-- [The whole app in 71 seconds](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [How to scrape a Telegram group](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [How to add scraped members to your group](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [How to mass message on Telegram](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [How to find Telegram groups by subject](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ## What no Telegram scraper can do
 

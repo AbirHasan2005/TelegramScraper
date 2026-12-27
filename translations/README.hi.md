@@ -8,15 +8,21 @@
 
 **[ऐप देखें](https://telegramscraper.shop/telegram-scraper-app)** · **[कीमतें](https://telegramscraper.shop/pricing)** · **[टेलीग्राम पर हमें लिखें: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![टेलीग्राम ग्रुप के मेंबरों की लिस्ट, नाम और यूज़रनेम के साथ](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*तस्वीरों में दिख रहे सभी लोग काल्पनिक हैं।*
+[71 सेकंड में पूरा ऐप](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*वीडियो में दिख रहे सभी लोग काल्पनिक हैं। वीडियो अंग्रेज़ी में हैं; आवाज़ प्लेयर में चालू करें।*
 
 ## यह क्या करता है
 
 ### टेलीग्राम ग्रुप के मेंबर निकालें
 
 ग्रुप का लिंक डालें और उसके मेंबर पाएँ: नाम, @username और ID, CSV, TXT या JSON फ़ाइल में, और ऐप में Excel में भी। हमारे टेस्ट में खुली लिस्ट से करीब 98% मेंबर मिले, हर ग्रुप से ज़्यादा से ज़्यादा 10,000, क्योंकि टेलीग्राम वहीं रुक जाता है। अगर लिस्ट छिपी हुई है, तो आपको वे लोग मिलते हैं जिन्होंने लिखा, जिनका ज़िक्र हुआ या जो ग्रुप में शामिल हुए।
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[ग्रुप के मेंबर कैसे निकालें](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### चैनल से लोग निकालें: जो कमेंट करते हैं
 
@@ -26,19 +32,25 @@
 
 यह लोगों को एक-एक करके, बीच में रुककर जोड़ता है और हर एक का नतीजा दिखाता है: जुड़ गया, उसकी सेटिंग इजाज़त नहीं देती, या पहले से ग्रुप में है।
 
-[![अपने टेलीग्राम ग्रुप में मेंबर जोड़ें](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[उन्हें अपने ग्रुप में कैसे जोड़ें](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### टेलीग्राम पर एक साथ कई लोगों को मैसेज भेजें
 
 मैसेज एक बार लिखें। वह एक के बाद एक सबको जाता है, किसी को दो बार नहीं मिलता, और रोकने पर बाद में वहीं से आगे चलता है।
 
-[![टेलीग्राम पर एक साथ कई लोगों को मैसेज भेजें](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[बल्क मैसेज कैसे भेजें](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### विषय के हिसाब से टेलीग्राम ग्रुप खोजें
 
 कोई विषय लिखें। प्रोग्राम टेलीग्राम पर उसे अलग-अलग तरह से लिखकर भी खोजता है और दिखाता है कि हर ग्रुप में कितने लोग हैं।
 
-[![विषय के हिसाब से टेलीग्राम ग्रुप खोजें](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[विषय के हिसाब से ग्रुप कैसे खोजें](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### कीवर्ड अलर्ट
 
@@ -102,13 +114,6 @@
 
 यह आपके देश पर और इस पर निर्भर है कि आप लिस्ट का क्या करते हैं। कई देशों में नाम और यूज़रनेम निजी डेटा माने जाते हैं।
 
-## वीडियो और तुलना (अंग्रेज़ी में)
-
-- [71 सेकंड में पूरा ऐप](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [ग्रुप के मेंबर कैसे निकालें](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [उन्हें अपने ग्रुप में कैसे जोड़ें](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [बल्क मैसेज कैसे भेजें](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [विषय के हिसाब से ग्रुप कैसे खोजें](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [आठ टेलीग्राम स्क्रैपर की तुलना](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[आठ टेलीग्राम स्क्रैपर की तुलना](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 यह प्रोग्राम टेलीग्राम का बनाया हुआ नहीं है। इसके इस्तेमाल की ज़िम्मेदारी आपकी है: टेलीग्राम के नियम और अपने देश के कानून मानें।

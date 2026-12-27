@@ -10,15 +10,21 @@
 
 **[شاهد التطبيق](https://telegramscraper.shop/telegram-scraper-app)** · **[الأسعار](https://telegramscraper.shop/pricing)** · **[راسلنا على تيليجرام: ‎@AkibHridoy](https://t.me/AkibHridoy)**
 
-[![قائمة بأعضاء مجموعة تيليجرام مع الأسماء وأسماء المستخدمين](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*كل الأشخاص في الصور من نسج الخيال.*
+[التطبيق كاملًا في 71 ثانية](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*كل الأشخاص في الفيديوهات من نسج الخيال. الفيديوهات بالإنجليزية، ويمكنك تشغيل الصوت من المشغّل.*
 
 ## ماذا يفعل البرنامج
 
 ### سحب أعضاء مجموعات تيليجرام
 
 الصق رابط المجموعة واحصل على أعضائها: الاسم و ‎@username والمعرّف ID، في ملف CSV أو TXT أو JSON، وفي التطبيق أيضًا بصيغة Excel. في اختباراتنا أعطت القائمة المفتوحة نحو 98% من الأعضاء، بحد أقصى 10,000 لكل مجموعة لأن تيليجرام يتوقف عند هذا العدد. وإذا كانت القائمة مخفية فستحصل على من كتبوا أو ذُكروا أو انضموا.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[كيف تسحب أعضاء مجموعة](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### سحب المتفاعلين من القنوات: من يعلّقون
 
@@ -28,19 +34,25 @@
 
 يضيف الأشخاص واحدًا بعد الآخر مع انتظار بينهم، ويعرض نتيجة كل شخص: أُضيف، أو إعداداته لا تسمح، أو موجود في المجموعة من قبل.
 
-[![إضافة أعضاء إلى مجموعتك في تيليجرام](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[كيف تضيفهم إلى مجموعتك](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### إرسال رسائل جماعية في تيليجرام
 
 اكتب الرسالة مرة واحدة. تصل إلى الأشخاص واحدًا بعد الآخر، ولا يستلمها أحد مرتين، وإذا أوقفت الإرسال فإنه يكمل لاحقًا من حيث توقف.
 
-[![إرسال رسائل جماعية في تيليجرام](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[كيف ترسل رسائل جماعية](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### البحث عن مجموعات تيليجرام حسب الموضوع
 
 اكتب موضوعًا. يبحث البرنامج في تيليجرام بطرق كتابة أخرى أيضًا، ويعرض عدد الأشخاص في كل مجموعة.
 
-[![البحث عن مجموعات تيليجرام حسب الموضوع](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[كيف تجد مجموعات حسب الموضوع](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### تنبيهات الكلمات المفتاحية
 
@@ -104,14 +116,7 @@
 
 يعتمد ذلك على بلدك وعلى ما تفعله بالقائمة. الأسماء وأسماء المستخدمين بيانات شخصية في بلدان كثيرة.
 
-## فيديوهات ومقارنة (بالإنجليزية)
-
-- [التطبيق كاملًا في 71 ثانية](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [كيف تسحب أعضاء مجموعة](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [كيف تضيفهم إلى مجموعتك](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [كيف ترسل رسائل جماعية](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [كيف تجد مجموعات حسب الموضوع](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [مقارنة بين ثمانية برامج](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[مقارنة بين ثمانية برامج](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 هذا البرنامج ليس من صنع تيليجرام. أنت مسؤول عن طريقة استخدامه: التزم بقواعد تيليجرام وقوانين بلدك.
 

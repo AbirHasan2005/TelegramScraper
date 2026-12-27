@@ -8,15 +8,21 @@
 
 **[Ver la aplicación](https://telegramscraper.shop/telegram-scraper-app)** · **[Precios](https://telegramscraper.shop/pricing)** · **[Escríbenos por Telegram: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![Lista de miembros de un grupo de Telegram con nombres y nombres de usuario](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*Todas las personas de las imágenes son inventadas.*
+[Toda la aplicación en 71 segundos](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*Todas las personas de los vídeos son inventadas. Los vídeos están en inglés; activa el sonido en el reproductor.*
 
 ## Qué hace
 
 ### Extraer miembros de grupos de Telegram
 
 Pega el enlace de un grupo y obtén sus miembros: nombre, @usuario e ID, en CSV, TXT o JSON, y en la aplicación también en Excel. En nuestras pruebas, una lista abierta dio cerca del 98% de los miembros, con un máximo de 10.000 por grupo, porque Telegram se detiene ahí. Si la lista está oculta, obtienes a quienes escribieron, fueron mencionados o se unieron.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[Cómo extraer los miembros de un grupo](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### Extraer personas de canales: quienes comentan
 
@@ -26,19 +32,25 @@ Telegram muestra los suscriptores de un canal solo a sus administradores. Lo que
 
 Añade a una persona tras otra, con una pausa entre ellas, y muestra el resultado de cada una: añadida, no lo permiten sus ajustes o ya está en el grupo.
 
-[![Añadir miembros a tu grupo de Telegram](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[Cómo añadirlos a tu grupo](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### Enviar mensajes masivos en Telegram
 
 Escribe el mensaje una vez. Llega a una persona tras otra, nadie lo recibe dos veces y, si lo detienes, después sigue donde se quedó.
 
-[![Enviar mensajes masivos en Telegram](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[Cómo enviar mensajes masivos](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### Buscar grupos de Telegram por tema
 
 Escribe un tema. El programa busca en Telegram también con otras formas de escribirlo y muestra cuántas personas hay en cada grupo.
 
-[![Buscar grupos de Telegram por tema](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[Cómo encontrar grupos por tema](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### Alertas por palabras clave
 
@@ -102,13 +114,6 @@ Una cuenta de Telegram y una clave de API gratuita de my.telegram.org. Te mostra
 
 Depende de tu país y de lo que hagas con la lista. En muchos lugares los nombres y nombres de usuario son datos personales.
 
-## Vídeos y comparación (en inglés)
-
-- [Toda la aplicación en 71 segundos](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [Cómo extraer los miembros de un grupo](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [Cómo añadirlos a tu grupo](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [Cómo enviar mensajes masivos](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [Cómo encontrar grupos por tema](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [Comparación de ocho scrapers de Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[Comparación de ocho scrapers de Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 Este programa no está hecho por Telegram. Tú eres responsable de cómo lo usas: respeta las normas de Telegram y las leyes de tu país.

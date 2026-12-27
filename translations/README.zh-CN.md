@@ -8,15 +8,21 @@
 
 **[查看应用](https://telegramscraper.shop/telegram-scraper-app)** · **[价格](https://telegramscraper.shop/pricing)** · **[在 Telegram 上联系我们: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![从 Telegram 群组采集的成员名单，包含姓名和用户名](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*图片中的人物均为虚构。*
+[71 秒看完整个应用](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*视频中的人物均为虚构。视频为英文，请在播放器中打开声音。*
 
 ## 功能
 
 ### Telegram 群成员采集
 
 粘贴群链接，即可得到群成员：姓名、@username 和 ID，保存为 CSV、TXT 或 JSON，应用版还支持 Excel。在我们的测试中，公开名单可以得到约 98% 的成员，每个群最多 10,000 人，因为 Telegram 最多只显示这么多。如果名单被隐藏，您得到的是发过言、被提到过或加入过的人。
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[如何采集群成员](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### 频道采集：发表评论的人
 
@@ -26,19 +32,25 @@ Telegram 只向频道管理员显示订阅者。可以得到的是在帖子下�
 
 程序逐个添加，中间有等待时间，并显示每个人的结果：已添加、对方的设置不允许，或已经在群里。
 
-[![拉人进群：把成员加进您的 Telegram 群](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[如何把他们加进您的群](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### Telegram 群发消息
 
 消息只需写一次。它会逐个发送，没有人会收到两次；中途停止后，可以从停下的地方继续。
 
-[![Telegram 群发消息](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[如何群发消息](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### 按主题查找 Telegram 群组
 
 输入一个主题。程序还会用其他写法在 Telegram 里搜索，并显示每个群有多少人。
 
-[![按主题查找 Telegram 群组](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[如何按主题找群](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### 关键词提醒
 
@@ -102,13 +114,6 @@ Telegram 只向频道管理员显示订阅者。可以得到的是在帖子下�
 
 这取决于您所在的国家以及您如何使用名单。在很多地方，姓名和用户名属于个人数据。
 
-## 视频和对比（英文）
-
-- [71 秒看完整个应用](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [如何采集群成员](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [如何把他们加进您的群](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [如何群发消息](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [如何按主题找群](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [八款 Telegram 采集工具对比](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[八款 Telegram 采集工具对比](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 本程序并非由 Telegram 开发。使用方式由您自己负责：请遵守 Telegram 的规定和您所在国家的法律。

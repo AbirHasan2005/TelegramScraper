@@ -10,15 +10,21 @@
 
 **[دیدن برنامه](https://telegramscraper.shop/telegram-scraper-app)** · **[قیمت‌ها](https://telegramscraper.shop/pricing)** · **[در تلگرام به ما پیام بدهید: ‎@AkibHridoy](https://t.me/AkibHridoy)**
 
-[![فهرست اعضای یک گروه تلگرام با نام و نام کاربری](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*همهٔ افراد در تصویرها ساختگی هستند.*
+[کل اپلیکیشن در 71 ثانیه](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*همهٔ افراد در ویدیوها ساختگی هستند. ویدیوها به زبان انگلیسی‌اند و صدا را می‌توانید در پخش‌کننده روشن کنید.*
 
 ## چه کارهایی می‌کند
 
 ### استخراج اعضای گروه تلگرام
 
 لینک گروه را وارد کنید و اعضایش را بگیرید: نام، ‎@username و شناسه (ID)، در فایل CSV یا TXT یا JSON، و در اپلیکیشن به‌صورت Excel هم. در آزمایش‌های ما از فهرست باز حدود 98% اعضا به دست آمد، حداکثر 10,000 نفر برای هر گروه، چون تلگرام همان‌جا متوقف می‌شود. اگر فهرست پنهان باشد، کسانی را می‌گیرید که نوشته‌اند، از آن‌ها نام برده شده یا عضو شده‌اند.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[چطور اعضای یک گروه را بگیریم](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### استخراج از کانال: کسانی که نظر می‌دهند
 
@@ -28,19 +34,25 @@
 
 آدم‌ها را یکی‌یکی و با مکث اضافه می‌کند و نتیجهٔ هر نفر را نشان می‌دهد: اضافه شد، تنظیماتش اجازه نمی‌دهد، یا از قبل در گروه است.
 
-[![افزودن عضو به گروه تلگرام شما](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[چطور آن‌ها را به گروه خودمان اضافه کنیم](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### ارسال پیام انبوه در تلگرام
 
 پیام را یک بار بنویسید. برای آدم‌ها یکی پس از دیگری فرستاده می‌شود، هیچ‌کس آن را دو بار نمی‌گیرد و اگر متوقفش کنید، بعداً از همان‌جا ادامه می‌دهد.
 
-[![ارسال پیام انبوه در تلگرام](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[چطور پیام انبوه بفرستیم](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### پیدا کردن گروه‌های تلگرام بر اساس موضوع
 
 یک موضوع بنویسید. برنامه در تلگرام با شکل‌های نوشتاری دیگر هم جست‌وجو می‌کند و نشان می‌دهد هر گروه چند نفر دارد.
 
-[![پیدا کردن گروه‌های تلگرام بر اساس موضوع](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[چطور گروه‌ها را بر اساس موضوع پیدا کنیم](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### هشدار کلمه‌های کلیدی
 
@@ -104,14 +116,7 @@
 
 به کشورتان و کاری که با فهرست می‌کنید بستگی دارد. نام و نام کاربری در خیلی از کشورها دادهٔ شخصی به حساب می‌آید.
 
-## ویدیوها و مقایسه (به انگلیسی)
-
-- [کل اپلیکیشن در 71 ثانیه](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [چطور اعضای یک گروه را بگیریم](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [چطور آن‌ها را به گروه خودمان اضافه کنیم](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [چطور پیام انبوه بفرستیم](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [چطور گروه‌ها را بر اساس موضوع پیدا کنیم](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [مقایسهٔ هشت برنامه](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[مقایسهٔ هشت برنامه](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 این برنامه ساختهٔ تلگرام نیست. مسئولیت استفاده از آن با شماست: قوانین تلگرام و کشور خود را رعایت کنید.
 

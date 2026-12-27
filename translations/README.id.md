@@ -8,15 +8,21 @@
 
 **[Lihat aplikasinya](https://telegramscraper.shop/telegram-scraper-app)** · **[Harga](https://telegramscraper.shop/pricing)** · **[Hubungi kami di Telegram: @AkibHridoy](https://t.me/AkibHridoy)**
 
-[![Daftar member grup Telegram dengan nama dan username](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*Semua orang di dalam gambar adalah rekaan.*
+[Seluruh aplikasi dalam 71 detik](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*Semua orang di dalam video adalah rekaan. Videonya berbahasa Inggris; nyalakan suara di pemutarnya.*
 
 ## Apa saja yang bisa dilakukan program ini
 
 ### Mengambil member grup Telegram
 
 Tempel tautan grup dan dapatkan membernya: nama, @username, dan ID, dalam file CSV, TXT, atau JSON, dan di aplikasi juga Excel. Dalam pengujian kami, daftar terbuka memberi sekitar 98% member, paling banyak 10.000 per grup, karena Telegram berhenti di situ. Jika daftarnya disembunyikan, Anda mendapat orang yang pernah menulis, disebut, atau bergabung.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[Cara mengambil member grup](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### Mengambil orang dari channel: yang berkomentar
 
@@ -26,19 +32,25 @@ Telegram hanya menampilkan subscriber channel kepada adminnya. Yang bisa didapat
 
 Program menambahkan orang satu per satu dengan jeda, lalu menampilkan hasil untuk setiap orang: berhasil ditambahkan, tidak diizinkan oleh pengaturannya, atau sudah ada di grup.
 
-[![Menambah member ke grup Telegram Anda](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[Cara menambahkannya ke grup Anda](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### Mengirim pesan massal di Telegram
 
 Tulis pesan sekali saja. Pesan dikirim ke penerima satu per satu, tidak ada yang menerimanya dua kali, dan jika dihentikan, pengiriman berlanjut nanti dari titik terakhir.
 
-[![Mengirim pesan massal di Telegram](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[Cara mengirim pesan massal](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### Mencari grup Telegram menurut topik
 
 Ketik sebuah topik. Program juga mencari di Telegram dengan ejaan lain dan menampilkan jumlah orang di setiap grup.
 
-[![Mencari grup Telegram menurut topik](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[Cara mencari grup menurut topik](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### Notifikasi kata kunci
 
@@ -102,13 +114,6 @@ Akun Telegram dan kunci API gratis dari my.telegram.org. Kami tunjukkan cara men
 
 Tergantung negara Anda dan apa yang Anda lakukan dengan daftar itu. Di banyak negara, nama dan username termasuk data pribadi.
 
-## Video dan perbandingan (dalam bahasa Inggris)
-
-- [Seluruh aplikasi dalam 71 detik](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [Cara mengambil member grup](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [Cara menambahkannya ke grup Anda](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [Cara mengirim pesan massal](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [Cara mencari grup menurut topik](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [Perbandingan delapan scraper Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[Perbandingan delapan scraper Telegram](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 Program ini bukan buatan Telegram. Anda bertanggung jawab atas pemakaiannya: ikuti aturan Telegram dan hukum di negara Anda.

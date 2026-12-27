@@ -8,15 +8,21 @@
 
 **[Uygulamayı görün](https://telegramscraper.shop/telegram-scraper-app)** · **[Fiyatlar](https://telegramscraper.shop/pricing)** · **[Telegram'dan bize yazın: @AkibHridoy](https://t.me/AkibHridoy)** · **[Türkçe site](https://telegramscraper.shop/tr/)**
 
-[![Bir Telegram grubundan çekilen üyelerin adları ve kullanıcı adları](https://telegramscraper.shop/assets/app/people-wide.webp)](https://telegramscraper.shop/telegram-scraper-app)
+https://github.com/user-attachments/assets/b78636db-cfc9-4446-90ae-580ee6b80d8e
 
-*Resimlerdeki kişilerin hiçbiri gerçek değildir.*
+[71 saniyede uygulamanın tamamı](https://telegramscraper.shop/videos/telegram-scraper-app)
+
+*Videolardaki kişilerin hiçbiri gerçek değildir. Videolar İngilizcedir; sesi oynatıcıdan açabilirsiniz.*
 
 ## Neler yapar
 
 ### Telegram grubundan üye çekme
 
 Grubun bağlantısını yapıştırın, üyelerini alın: ad, @kullanıcıadı ve ID. Dosya CSV, TXT veya JSON olur, uygulamada Excel de vardır. Açık listelerde testlerimizde üyelerin yaklaşık %98'i geldi, grup başına en fazla 10.000 kişi, çünkü Telegram listeyi orada keser. Liste gizliyse, yazan, adı geçen veya gruba katılan kişileri alırsınız.
+
+https://github.com/user-attachments/assets/4efec703-31da-4c04-af97-885099d2a307
+
+[Bir gruptan üye çekme](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
 
 ### Kanaldan üye çekme: yorum yapanlar
 
@@ -26,19 +32,25 @@ Telegram bir kanalın abonelerini yalnızca yöneticilerine gösterir. Alabilece
 
 Kişileri tek tek, arada bekleyerek ekler ve her biri için sonucu gösterir: eklendi, ayarları izin vermiyor veya zaten grupta.
 
-[![Telegram üye ekleme: listeden kendi grubunuza](https://telegramscraper.shop/assets/app/adding-wide.webp)](https://telegramscraper.shop/adder)
+https://github.com/user-attachments/assets/5ad91064-7a85-4d1b-a0ad-b59d64024441
+
+[Üyeleri kendi grubunuza ekleme](https://telegramscraper.shop/videos/how-to-add-scraped-members)
 
 ### Telegram toplu mesaj gönderme
 
 Mesajı bir kez yazın. Kişilere sırayla gider, kimse iki kez almaz ve durdurursanız sonra kaldığı yerden devam eder.
 
-[![Telegram toplu mesaj gönderme](https://telegramscraper.shop/assets/app/message-wide.webp)](https://telegramscraper.shop/sender)
+https://github.com/user-attachments/assets/9726ed35-b658-4939-b08c-6f39c0163f2c
+
+[Toplu mesaj gönderme](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
 
 ### Konuya göre Telegram grubu bulma
 
 Bir konu yazın. Program Telegram'da farklı yazılışlarla da arar ve her grubun kaç kişi olduğunu gösterir.
 
-[![Konuya göre Telegram grubu bulma](https://telegramscraper.shop/assets/app/find-wide.webp)](https://telegramscraper.shop/ai-telegram-scraper)
+https://github.com/user-attachments/assets/6f662e53-7a10-49a7-a1bc-eeb46ba011e7
+
+[Konuya göre grup bulma](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
 
 ### Anahtar kelime bildirimleri
 
@@ -102,13 +114,6 @@ Bir Telegram hesabına ve my.telegram.org adresinden alınan ücretsiz bir API a
 
 Bu, ülkenize ve listeyle ne yaptığınıza bağlıdır. Adlar ve kullanıcı adları birçok ülkede kişisel veri sayılır.
 
-## Videolar ve karşılaştırma (İngilizce)
-
-- [71 saniyede uygulamanın tamamı](https://telegramscraper.shop/videos/telegram-scraper-app)
-- [Bir gruptan üye çekme](https://telegramscraper.shop/videos/how-to-scrape-a-telegram-group)
-- [Üyeleri kendi grubunuza ekleme](https://telegramscraper.shop/videos/how-to-add-scraped-members)
-- [Toplu mesaj gönderme](https://telegramscraper.shop/videos/how-to-mass-message-on-telegram)
-- [Konuya göre grup bulma](https://telegramscraper.shop/videos/how-to-find-telegram-groups)
-- [Sekiz Telegram scraper karşılaştırması](https://telegramscraper.shop/blog/best-telegram-scraper-2026)
+**[Sekiz Telegram scraper karşılaştırması](https://telegramscraper.shop/blog/best-telegram-scraper-2026)** (English)
 
 Bu program Telegram tarafından yapılmamıştır. Nasıl kullandığınızdan siz sorumlusunuz: Telegram'ın kurallarına ve ülkenizin yasalarına uyun.
